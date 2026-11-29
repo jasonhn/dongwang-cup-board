@@ -16,12 +16,12 @@
     "group_wechat": "Greg-Mind",
     "description": "懂王杯 Dota 2 内战战绩看板：按时间筛选玩家胜负与组队胜率。"
   },
-  "generated_at_utc": "2026-11-29T14:01:41.387658+00:00",
+  "generated_at_utc": "2026-11-29T21:44:29.492185+00:00",
   "time_zone": "Asia/Shanghai",
   "source": "OpenDota public API",
   "metadata": {
-    "match_ids_returned": 47,
-    "matches_available": 45,
+    "match_ids_returned": 49,
+    "matches_available": 47,
     "unavailable_matches": [],
     "anonymous_player_slots": 0,
     "incomplete_roster_match_ids": [],
@@ -4990,6 +4990,226 @@
           "kills": 17,
           "deaths": 0,
           "assists": 21
+        }
+      ]
+    },
+    {
+      "match_id": 9110587833,
+      "league_id": 19905,
+      "start_time": 1795959194,
+      "duration": 2969,
+      "radiant_win": false,
+      "game_mode": 2,
+      "players": [
+        {
+          "account_id": 145165864,
+          "personaname": "三楼贵宾一位",
+          "display_name": null,
+          "player_slot": 0,
+          "hero_id": 32,
+          "kills": 20,
+          "deaths": 9,
+          "assists": 6
+        },
+        {
+          "account_id": 161379159,
+          "personaname": "Ω",
+          "display_name": null,
+          "player_slot": 1,
+          "hero_id": 64,
+          "kills": 3,
+          "deaths": 14,
+          "assists": 20
+        },
+        {
+          "account_id": 264771152,
+          "personaname": "valeria",
+          "display_name": null,
+          "player_slot": 2,
+          "hero_id": 4,
+          "kills": 6,
+          "deaths": 9,
+          "assists": 8
+        },
+        {
+          "account_id": 188517130,
+          "personaname": "悟天克斯",
+          "display_name": null,
+          "player_slot": 3,
+          "hero_id": 123,
+          "kills": 0,
+          "deaths": 6,
+          "assists": 18
+        },
+        {
+          "account_id": 175574734,
+          "personaname": "曹达华",
+          "display_name": null,
+          "player_slot": 4,
+          "hero_id": 29,
+          "kills": 6,
+          "deaths": 7,
+          "assists": 13
+        },
+        {
+          "account_id": 136480670,
+          "personaname": "阳顶天",
+          "display_name": null,
+          "player_slot": 128,
+          "hero_id": 5,
+          "kills": 5,
+          "deaths": 14,
+          "assists": 13
+        },
+        {
+          "account_id": 1609751831,
+          "personaname": "低手克星",
+          "display_name": null,
+          "player_slot": 129,
+          "hero_id": 49,
+          "kills": 14,
+          "deaths": 3,
+          "assists": 17
+        },
+        {
+          "account_id": 131204688,
+          "personaname": "一支穿云箭",
+          "display_name": null,
+          "player_slot": 130,
+          "hero_id": 21,
+          "kills": 10,
+          "deaths": 9,
+          "assists": 20
+        },
+        {
+          "account_id": 895802137,
+          "personaname": "苏锵锵",
+          "display_name": null,
+          "player_slot": 131,
+          "hero_id": 93,
+          "kills": 5,
+          "deaths": 4,
+          "assists": 15
+        },
+        {
+          "account_id": 140597433,
+          "personaname": "Hi",
+          "display_name": null,
+          "player_slot": 132,
+          "hero_id": 16,
+          "kills": 11,
+          "deaths": 5,
+          "assists": 23
+        }
+      ]
+    },
+    {
+      "match_id": 9110715084,
+      "league_id": 19905,
+      "start_time": 1795963843,
+      "duration": 2810,
+      "radiant_win": false,
+      "game_mode": 2,
+      "players": [
+        {
+          "account_id": 166227714,
+          "personaname": "绿箭侠",
+          "display_name": null,
+          "player_slot": 0,
+          "hero_id": 15,
+          "kills": 6,
+          "deaths": 9,
+          "assists": 21
+        },
+        {
+          "account_id": 264771152,
+          "personaname": "valeria",
+          "display_name": null,
+          "player_slot": 1,
+          "hero_id": 36,
+          "kills": 22,
+          "deaths": 5,
+          "assists": 7
+        },
+        {
+          "account_id": 202188193,
+          "personaname": "千秋",
+          "display_name": null,
+          "player_slot": 2,
+          "hero_id": 50,
+          "kills": 4,
+          "deaths": 22,
+          "assists": 24
+        },
+        {
+          "account_id": 136480670,
+          "personaname": "阳顶天",
+          "display_name": null,
+          "player_slot": 3,
+          "hero_id": 137,
+          "kills": 8,
+          "deaths": 13,
+          "assists": 18
+        },
+        {
+          "account_id": 175574734,
+          "personaname": "曹达华",
+          "display_name": null,
+          "player_slot": 4,
+          "hero_id": 87,
+          "kills": 5,
+          "deaths": 6,
+          "assists": 28
+        },
+        {
+          "account_id": 145165864,
+          "personaname": "三楼贵宾一位",
+          "display_name": null,
+          "player_slot": 128,
+          "hero_id": 39,
+          "kills": 20,
+          "deaths": 8,
+          "assists": 16
+        },
+        {
+          "account_id": 267125592,
+          "personaname": "1+1",
+          "display_name": null,
+          "player_slot": 129,
+          "hero_id": 77,
+          "kills": 9,
+          "deaths": 3,
+          "assists": 23
+        },
+        {
+          "account_id": 131204688,
+          "personaname": "一支穿云箭",
+          "display_name": null,
+          "player_slot": 130,
+          "hero_id": 54,
+          "kills": 3,
+          "deaths": 10,
+          "assists": 23
+        },
+        {
+          "account_id": 136502788,
+          "personaname": "霸刀宋三",
+          "display_name": null,
+          "player_slot": 131,
+          "hero_id": 101,
+          "kills": 7,
+          "deaths": 12,
+          "assists": 24
+        },
+        {
+          "account_id": 161379159,
+          "personaname": "Ω",
+          "display_name": null,
+          "player_slot": 132,
+          "hero_id": 30,
+          "kills": 14,
+          "deaths": 12,
+          "assists": 28
         }
       ]
     }
