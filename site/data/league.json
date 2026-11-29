@@ -16,12 +16,12 @@
     "group_wechat": "Greg-Mind",
     "description": "懂王杯 Dota 2 内战战绩看板：按时间筛选玩家胜负与组队胜率。"
   },
-  "generated_at_utc": "2026-11-26T18:39:44.026158+00:00",
+  "generated_at_utc": "2026-11-29T14:01:41.387658+00:00",
   "time_zone": "Asia/Shanghai",
   "source": "OpenDota public API",
   "metadata": {
-    "match_ids_returned": 46,
-    "matches_available": 44,
+    "match_ids_returned": 47,
+    "matches_available": 45,
     "unavailable_matches": [],
     "anonymous_player_slots": 0,
     "incomplete_roster_match_ids": [],
@@ -4880,6 +4880,116 @@
           "kills": 7,
           "deaths": 8,
           "assists": 9
+        }
+      ]
+    },
+    {
+      "match_id": 9110497597,
+      "league_id": 19905,
+      "start_time": 1795955689,
+      "duration": 2405,
+      "radiant_win": false,
+      "game_mode": 2,
+      "players": [
+        {
+          "account_id": 131204688,
+          "personaname": "一支穿云箭",
+          "display_name": null,
+          "player_slot": 0,
+          "hero_id": 2,
+          "kills": 1,
+          "deaths": 12,
+          "assists": 10
+        },
+        {
+          "account_id": 145165864,
+          "personaname": "三楼贵宾一位",
+          "display_name": null,
+          "player_slot": 1,
+          "hero_id": 74,
+          "kills": 1,
+          "deaths": 10,
+          "assists": 16
+        },
+        {
+          "account_id": 123942225,
+          "personaname": "胆小菇QAQ",
+          "display_name": null,
+          "player_slot": 2,
+          "hero_id": 126,
+          "kills": 8,
+          "deaths": 10,
+          "assists": 8
+        },
+        {
+          "account_id": 895802137,
+          "personaname": "苏锵锵",
+          "display_name": null,
+          "player_slot": 3,
+          "hero_id": 63,
+          "kills": 23,
+          "deaths": 6,
+          "assists": 8
+        },
+        {
+          "account_id": 161379159,
+          "personaname": "Ω",
+          "display_name": null,
+          "player_slot": 4,
+          "hero_id": 5,
+          "kills": 3,
+          "deaths": 14,
+          "assists": 21
+        },
+        {
+          "account_id": 136480670,
+          "personaname": "阳顶天",
+          "display_name": null,
+          "player_slot": 128,
+          "hero_id": 85,
+          "kills": 10,
+          "deaths": 11,
+          "assists": 30
+        },
+        {
+          "account_id": 1609751831,
+          "personaname": "低手克星",
+          "display_name": null,
+          "player_slot": 129,
+          "hero_id": 14,
+          "kills": 10,
+          "deaths": 8,
+          "assists": 21
+        },
+        {
+          "account_id": 140597433,
+          "personaname": "Hi",
+          "display_name": null,
+          "player_slot": 130,
+          "hero_id": 120,
+          "kills": 8,
+          "deaths": 5,
+          "assists": 12
+        },
+        {
+          "account_id": 483958320,
+          "personaname": "念头通达",
+          "display_name": null,
+          "player_slot": 131,
+          "hero_id": 87,
+          "kills": 7,
+          "deaths": 12,
+          "assists": 28
+        },
+        {
+          "account_id": 264771152,
+          "personaname": "valeria",
+          "display_name": null,
+          "player_slot": 132,
+          "hero_id": 54,
+          "kills": 17,
+          "deaths": 0,
+          "assists": 21
         }
       ]
     }
