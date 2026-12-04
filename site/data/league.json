@@ -16,7 +16,7 @@
     "group_wechat": "Greg-Mind",
     "description": "懂王杯 Dota 2 内战战绩看板：按时间筛选玩家胜负与组队胜率。"
   },
-  "generated_at_utc": "2026-11-30T13:08:05.474892+00:00",
+  "generated_at_utc": "2026-12-04T09:53:56.844267+00:00",
   "time_zone": "Asia/Shanghai",
   "source": "OpenDota public API",
   "metadata": {
@@ -4783,7 +4783,7 @@
       "players": [
         {
           "account_id": 147584915,
-          "personaname": "女友太用力害我变直女",
+          "personaname": "GGBO",
           "display_name": null,
           "player_slot": 0,
           "hero_id": 65,
@@ -5283,7 +5283,7 @@
         },
         {
           "account_id": 147584915,
-          "personaname": "女友太用力害我变直女",
+          "personaname": "GGBO",
           "display_name": null,
           "player_slot": 129,
           "hero_id": 74,
